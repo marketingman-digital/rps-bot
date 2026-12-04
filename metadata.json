@@ -1,6 +1,0 @@
-{
-  "name": "RPS Bot — Rock Paper Scissors",
-  "description": "Play Rock Paper Scissors against an adaptive AI bot in Best-of-5 or Endless mode. Track win streaks and outsmart pattern prediction.",
-  "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
-}
