@@ -12,4 +12,4 @@ Disallow: /gate
 Disallow: /protected
 
 # Sitemap location
-Sitemap: https://rps-bot.netlify.app/sitemap.xml
+Sitemap: https://rpsarenabot.vercel.app/sitemap.xml
